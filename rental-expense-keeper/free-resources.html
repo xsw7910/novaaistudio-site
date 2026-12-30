@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free resources for landlords</title>
+<meta name="description" content="A free rental income and expense spreadsheet, mileage log, year-end checklist and receipt splitter for landlords in Canada and the US.">
+<meta name="theme-color" content="#faf7ef">
+<link rel="canonical" href="https://xsw7910.github.io/novaaistudio-site/rental-expense-keeper/free-resources.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free resources for landlords">
+<meta property="og:description" content="A free rental income and expense spreadsheet, mileage log, year-end checklist and receipt splitter for landlords in Canada and the US.">
+<meta property="og:url" content="https://xsw7910.github.io/novaaistudio-site/rental-expense-keeper/free-resources.html">
+<meta property="og:image" content="https://xsw7910.github.io/novaaistudio-site/rental-expense-keeper/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<div class="head"><img src="img/street-day.svg" width="2400" height="900" alt=""><div class="wrap"><nav aria-label="Main"><b><img src="img/icon.png" alt=""><a href=index.html>Rental Expense Keeper</a></b><a href="index.html#scan">Features</a><a href="how-to-use.html">How to use</a><a href="free-resources.html">Free resources</a><a href="index.html#plans">Plans</a></nav><div class="in"><h1>Free resources for small landlords</h1><p class="lead">A spreadsheet, two printable pages and a receipt calculator. You don’t need the app or an email address to use them.</p></div></div></div>
+<main class="res">
+<section class="band" id="downloads"><div class="wrap"><h2>Download and use today</h2><div class="dl">
+ <article><div class="pic"><img src="img/dl-sheet.webp" width="680" height="390" alt="Summary sheet of the tracker, with expenses by category and property."></div><h3>Income and expense tracker</h3><p>For up to four properties. Enter rent, costs and trips, and the summary adds them up by property and tax line. Works in Excel and Google Sheets.</p><a class="btn" href="downloads/rental-income-expense-tracker.xlsx" download>Download the spreadsheet</a></article>
+ <article><div class="pic"><img src="img/dl-log.webp" width="680" height="545" alt="Printable mileage log."></div><h3>Mileage log</h3><p>One page to keep in the car, with room for the odometer readings.</p><a class="btn" href="downloads/mileage-log.pdf" download>Download the PDF</a></article>
+ <article><div class="pic"><img src="img/dl-checklist.webp" width="680" height="545" alt="Printable year-end checklist."></div><h3>Year-end checklist</h3><p>What to gather before you see your accountant.</p><a class="btn" href="downloads/year-end-checklist.pdf" download>Download the PDF</a></article>
+</div></div></section>
+<section class="band sage" id="splitter"><div class="wrap split">
+ <div><h2>Split a mixed receipt</h2><p class="lead">Paint for the unit and snacks for you, on one receipt? Tick what belongs to the rental. The calculator adds that part’s share of the sales tax.</p><p style="margin-top:18px">The tax is spread by price, so it’s an estimate when some items on the receipt weren’t taxed. Everything stays in your browser.</p></div>
+ <div class="tool"><div id="rows"></div><div class="tax"><label for="taxin">Sales tax on the receipt</label><input class="n" type="text" inputmode="decimal" id="taxin"></div>
+  <div class="bs"><button class="btn line" type="button" id="add">Add an item</button><button class="btn line" type="button" id="clear">Start over</button></div>
+  <div class="out" aria-live="polite"><span>For the rental</span><strong id="sum"></strong><small id="msg"></small></div>
+  <div class="bs"><button class="btn" type="button" id="copy">Copy the result</button></div></div>
+</div></section>
+<section class="band" id="lines"><div class="wrap"><h2>Which tax line does it go on?</h2><p class="lead">Common rental costs, and the lines they’re usually reported on. Check the unusual ones with your accountant.</p>
+<table class="stack"><thead><tr><th>Cost</th><th>Canada, form T776</th><th>US, Schedule E</th></tr></thead><tbody><tr><td>Advertising</td><td><b>8521</b>Advertising</td><td><b>5</b>Advertising</td></tr><tr><td>Cleaning and laundry</td><td><b>9270</b>Other expenses</td><td><b>7</b>Cleaning and maintenance</td></tr><tr><td>Condo and HOA fees</td><td><b>9270</b>Other expenses</td><td><b>19</b>Other</td></tr><tr><td>Fridges, stoves, furniture</td><td>Usually a capital cost (CCA)</td><td>Usually depreciated</td></tr><tr><td>Guest supplies</td><td><b>9270</b>Other expenses</td><td><b>15</b>Supplies</td></tr><tr><td>Insurance</td><td><b>8690</b>Insurance</td><td><b>9</b>Insurance</td></tr><tr><td>Landscaping and pest control</td><td><b>9270</b>Other expenses</td><td><b>7</b>Cleaning and maintenance</td></tr><tr><td>Legal and accounting</td><td><b>8860</b>Professional fees</td><td><b>10</b>Legal and other professional fees</td></tr><tr><td>Management fees</td><td><b>8871</b>Management and administration fees</td><td><b>11</b>Management fees</td></tr><tr><td>Mortgage interest</td><td><b>8710</b>Interest and bank charges</td><td><b>12</b>Mortgage interest paid to banks, etc.</td></tr><tr><td>Office costs</td><td><b>8810</b>Office expenses</td><td><b>19</b>Other</td></tr><tr><td>Property taxes</td><td><b>9180</b>Property taxes</td><td><b>16</b>Taxes</td></tr><tr><td>Repairs</td><td><b>8960</b>Repairs and maintenance</td><td><b>14</b>Repairs</td></tr><tr><td>Travel and vehicle</td><td>Travel (9200) or motor vehicle (9281)</td><td><b>6</b>Auto and travel</td></tr><tr><td>Utilities</td><td><b>9220</b>Utilities</td><td><b>17</b>Utilities</td></tr></tbody></table>
+<p class="note" style="margin-top:16px">Checked in December 2026 against the CRA’s 2025 rental guide and the IRS’s 2026 Schedule E. Count only the interest part of a mortgage payment. Improvements usually aren’t repairs.</p></div></section>
+<section class="band sage" id="keep"><div class="wrap"><h2>How long to keep your receipts</h2><div class="keep">
+<div><strong>6 years</strong><p>In Canada, generally six years from the end of the tax year they belong to. <a href="https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html">CRA rental income guide</a></p></div>
+<div><strong>3 years</strong><p>In the US, generally three years after you file, and longer in some cases. Keep records about the property itself until that period ends for the year you sell it. <a href="https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records">IRS record rules</a></p></div></div></div></section>
+<section class="band" id="official"><div class="wrap split"><h2>From the tax agencies</h2><ul class="links">
+<li><a href="https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html">T4036, Rental Income</a><span>The CRA’s guide to form T776, with a chart for telling repairs from improvements.</span></li>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/business-expenses/motor-vehicle-expenses/motor-vehicle-records.html">Motor vehicle records</a><span>What the CRA wants in a mileage log.</span></li>
+<li><a href="https://www.irs.gov/pub/irs-pdf/p527.pdf">Publication 527, Residential Rental Property</a><span>The IRS guide for renting out a home, including deposits and depreciation.</span></li>
+<li><a href="https://www.irs.gov/publications/p463">Publication 463, Travel, Gift, and Car Expenses</a><span>The IRS rules for car records.</span></li></ul></div></section>
+</main>
+<div class="cta"><div class="wrap"><h2>Coming soon to Google Play</h2><a class="btn" href="index.html">See the app</a></div></div>
+<footer><div class="wrap"><b>Rental Expense Keeper</b><a href="how-to-use.html">How to use</a><a href="free-resources.html">Free resources</a><a href="how-to-use.html#questions">Questions</a><a href="https://xsw7910.github.io/novaaistudio-site/terms.html">Terms</a><a href="https://xsw7910.github.io/novaaistudio-site/privacy.html">Privacy</a><a href="mailto:novaai.studio.support@gmail.com">novaai.studio.support@gmail.com</a>
+<p>Made by NovaAI Studio in Alberta, Canada. For record-keeping only. Nothing here is tax, legal or accounting advice.</p></div></footer>
+<script>
+{
+const $=id=>document.getElementById(id),KEY='rek-split';
+const sample=()=>({tax:'5.05',rows:[['Interior paint','46.99',true],['Dog biscuits','9.49',false],['Door lock set','38.50',true],['Birthday card','5.99',false]].map(([n,p,on])=>({n,p,on}))});
+let s;try{s=JSON.parse(localStorage.getItem(KEY))}catch{}
+if(!s||!Array.isArray(s.rows))s=sample();
+const cents=t=>{t=String(t).replace(/[$,\s]/g,'').replace('\u2212','-');if(!t)return 0;return /^-?\d*\.?\d{0,2}$/.test(t)&&/\d/.test(t)?Math.round(+t*100):null};
+const money=c=>(c<0?'-':'')+'$'+(Math.abs(c)/100).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+// Tax by price, whole cents, largest remainders first: the same rule as the app.
+const spread=(p,tax)=>{const b=p.reduce((a,c)=>a+c,0);if(tax<=0||b<=0)return p.map(()=>0);
+  const f=p.map(c=>Math.floor(tax*c/b));const left=tax-f.reduce((a,c)=>a+c,0);
+  p.map((c,i)=>[tax*c-f[i]*b,i]).sort((x,y)=>y[0]-x[0]||x[1]-y[1]).slice(0,left).forEach(([,i])=>f[i]++);return f};
+let text='';
+const total=()=>{
+  const p=s.rows.map(r=>cents(r.p)),tax=cents(s.tax);
+  [...$('rows').children].forEach((d,i)=>d.querySelector('.n').setAttribute('aria-invalid',p[i]===null));
+  $('taxin').setAttribute('aria-invalid',tax===null||tax<0);
+  if(p.includes(null)||tax===null||tax<0){$('sum').textContent='\u2013';$('msg').textContent='Check the amounts marked in red';text='';return}
+  const f=spread(p,tax);let a=0,t=0,n=0,all=0;
+  s.rows.forEach((r,i)=>{all+=p[i]+f[i];if(r.on){n++;a+=p[i]+f[i];t+=f[i]}});
+  $('sum').textContent=money(a);$('msg').textContent=`${n} ${n===1?'item':'items'}, including ${money(t)} tax. The rest is ${money(all-a)}.`;
+  text=s.rows.map((r,i)=>r.on?`${r.n||'Item'}: ${money(p[i]+f[i])}`:'').filter(Boolean).join('\n')+`\nTotal for the rental: ${money(a)}, including ${money(t)} tax`;
+  try{localStorage.setItem(KEY,JSON.stringify(s))}catch{}
+};
+const draw=()=>{
+  $('rows').replaceChildren(...s.rows.map((r,i)=>{
+    const d=document.createElement('div');d.className='r';
+    const mk=(type,id,label,cls)=>{const e=document.createElement('input');e.type=type;e.id=id+i;e.setAttribute('aria-label',`${label}, item ${i+1}`);if(cls)e.className=cls;return e};
+    const c=mk('checkbox','on','For the rental'),n=mk('text','name','Name'),p=mk('text','price','Price','n'),x=document.createElement('button');
+    c.checked=r.on;n.value=r.n;n.placeholder='Item';p.value=r.p;p.placeholder='0.00';p.inputMode='decimal';x.type='button';x.className='x';x.setAttribute('aria-label',`Remove item ${i+1}`);
+    c.onchange=()=>{r.on=c.checked;total()};n.oninput=()=>{r.n=n.value;total()};p.oninput=()=>{r.p=p.value;total()};
+    x.onclick=()=>{s.rows.splice(i,1);if(!s.rows.length)s.rows.push({n:'',p:'',on:true});draw()};
+    d.append(c,n,p,x);return d}));
+  $('taxin').value=s.tax;total();
+};
+$('taxin').oninput=()=>{s.tax=$('taxin').value;total()};
+$('add').onclick=()=>{s.rows.push({n:'',p:'',on:true});draw();$('name'+(s.rows.length-1)).focus()};
+$('clear').onclick=()=>{s={tax:'',rows:[{n:'',p:'',on:true},{n:'',p:'',on:false}]};draw();$('name0').focus()};
+$('copy').onclick=async()=>{const b=$('copy');if(!text){b.textContent='Fix the amounts first'}else{try{await navigator.clipboard.writeText(text);b.textContent='Copied'}catch{b.textContent='Copying isn\u2019t allowed here'}}setTimeout(()=>b.textContent='Copy the result',1800)};
+draw();
+for(const c of document.querySelectorAll('.stack td'))c.dataset.l=c.closest('table').rows[0].cells[c.cellIndex].textContent;
+}
+</script>
+</body>
+</html>
