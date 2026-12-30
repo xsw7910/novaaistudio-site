@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rental Expense Keeper</title>
+<meta name="description" content="Scan a receipt, tick the items that belong to your rental, and see what each property earned. For landlords with a few units in Canada and the US.">
+<meta name="theme-color" content="#faf7ef">
+<link rel="canonical" href="https://xsw7910.github.io/novaaistudio-site/rental-expense-keeper/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rental Expense Keeper">
+<meta property="og:description" content="Scan a receipt, tick the items that belong to your rental, and see what each property earned. For landlords with a few units in Canada and the US.">
+<meta property="og:url" content="https://xsw7910.github.io/novaaistudio-site/rental-expense-keeper/">
+<meta property="og:image" content="https://xsw7910.github.io/novaaistudio-site/rental-expense-keeper/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<div class="top"><img class="village" src="img/street-day.svg" width="2400" height="900" alt=""><div class="wrap">
+ <nav aria-label="Main"><b><img src="img/icon.png" alt="">Rental Expense Keeper</b><a href="#scan">Features</a><a href="how-to-use.html">How to use</a><a href="free-resources.html">Free resources</a><a href="#plans">Plans</a></nav>
+ <main class="hero">
+  <div>
+   <h1>The paint is for the rental. The dog biscuits aren’t.</h1>
+   <p class="lead">Scan the receipt and tick what’s for your property. Made for small landlords in Canada and the US.</p>
+   <!-- When the app is public, put a link to its Google Play page first and drop the span. -->
+   <div class="store"><a href="#scan">See it in the app</a><span>Coming soon to Google Play</span></div>
+  </div>
+  <img class="village small" src="img/street-day.svg" width="2400" height="900" alt="">
+  <div class="paper">
+   <div class="rc">
+    <header><strong>Corner Hardware</strong>Dec 12, 2026<br>Tap an item to change it</header>
+    <div id="items"></div>
+    <dl><dt>Subtotal</dt><dd>142.42</dd><dt>GST 5%</dt><dd>7.12</dd><dt class="t">Total</dt><dd class="t">149.54</dd></dl>
+   </div>
+   <div class="out" aria-live="polite"><span>Elm House, Unit 2</span><strong id="sum">$130.68</strong><small id="tax">4 items, with their $6.23 share of the tax</small></div>
+  </div>
+ </main>
+</div></div>
+
+<section class="band scan" id="scan"><div class="wrap g">
+ <div>
+  <h2>You don’t have to type it all in</h2>
+  <p class="lead">AI reads the receipt or PDF bill. You check it before it’s saved.</p>
+  <p class="go"><a href="how-to-use.html#scan">How scanning works</a></p>
+ </div>
+ <figure><img class="shot" src="img/review.webp" width="824" height="1390" alt="App screen listing seven items from a Corner Hardware receipt. Four are ticked, adding up to 130.68 Canadian dollars."></figure>
+ <figure><img class="shot" src="img/expenses.webp" width="824" height="1720" alt="App screen listing expenses for Elm House, Unit 2, including the hardware store receipt." loading="lazy"><figcaption>Screens show sample records.</figcaption></figure>
+</div></section>
+
+<section class="band won"><div class="wrap g">
+ <div>
+  <h2>Which unit made money this year?</h2>
+  <p class="lead">Rent minus expenses, for every property.</p>
+  <div class="unit"><p><span>Elm House, Unit 2</span><strong>$9,086.87</strong></p></div>
+  <div class="unit"><p><span>Maple Street Condo</span><strong>$8,259.46</strong></p></div>
+  <p class="note">Sample records</p>
+ </div>
+ <figure><img class="shot" src="img/reports.webp" width="824" height="1720" alt="Reports screen showing income, expenses and profit for two properties." loading="lazy"></figure>
+</div></section>
+
+<section class="band tax" id="tax"><div class="wrap g">
+ <figure><img class="shot" src="img/tax.webp" width="824" height="1721" alt="Year-End Tax Package screen for Canada T776, listing each property’s totals by form line." loading="lazy"></figure>
+ <div>
+  <h2>Hand your accountant one file</h2>
+  <p class="lead">Your year, sorted by T776 or Schedule E line, with the receipts numbered to match.</p>
+  <p class="go"><a href="free-resources.html#lines">See the tax lines</a></p>
+ </div>
+</div></section>
+
+<section class="band year"><div class="wrap">
+ <h2>And the rest of the year</h2>
+ <div class="g">
+  <article><h3>Notice when rent is missing</h3><div class="pic"><img src="img/rent.webp" width="760" height="302" loading="lazy" alt="Card on the Home screen: rent not recorded yet for Elm House, Unit 2, with a Record Rent button."></div></article>
+  <article><h3>Set up a bill once</h3><div class="pic"><img src="img/recurring.webp" width="760" height="686" loading="lazy" alt="Recurring Expenses screen with condo fees, internet and home insurance."></div></article>
+  <article><h3>Move to a new phone</h3><div class="pic"><img src="img/backup.webp" width="760" height="833" loading="lazy" alt="Backup and Restore screen."></div></article>
+ </div>
+</div></section>
+
+<section class="band priv"><div class="wrap">
+ <h2>Your records stay on your phone</h2>
+ <p class="lead">No account needed. A receipt goes to OpenAI only when you ask the app to read it. <a href="how-to-use.html#privacy">More about privacy</a></p>
+</div></section>
+
+<section class="plan" id="plans"><div class="house"><img src="img/house.svg" width="2400" height="900" alt="" loading="lazy"><div class="wrap"><h2>Free for one property</h2></div></div><div class="wrap">
+ <div class="g">
+  <div><h3>Free</h3><ul><li>One property</li><li>10 receipt scans</li><li>Rent and expenses</li><li>Backup file</li></ul></div>
+  <div><h3>Yearly plan</h3><ul><li>Unlimited properties</li><li>Up to 60 receipt scans a day</li><li>Tax package and CSV files</li><li>Bills that repeat</li><li>Receipt photos in your backup</li></ul></div>
+ </div>
+ <p>One more scan costs US$0.29, or the local price on Google Play. The yearly plan renews until you cancel.</p>
+</div></section>
+
+<footer><div class="wrap"><b>Rental Expense Keeper</b><a href="how-to-use.html">How to use</a><a href="free-resources.html">Free resources</a><a href="how-to-use.html#questions">Questions</a><a href="https://xsw7910.github.io/novaaistudio-site/terms.html">Terms</a><a href="https://xsw7910.github.io/novaaistudio-site/privacy.html">Privacy</a><a href="mailto:novaai.studio.support@gmail.com">novaai.studio.support@gmail.com</a>
+<p>Made by NovaAI Studio in Alberta, Canada. For record-keeping only. Nothing here is tax, legal or accounting advice.</p></div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+// The sample receipt. Prices in cents; the last value is what the app would suggest.
+const items=[['Interior paint',4699,1],['Dog biscuits',949,0],['Door lock set',3850,1],['Furnace filters',2498,1],['Birthday card',599,0],['LED bulbs',1398,1],['Chocolate bar',249,0]];
+const TAX=712,SUB=items.reduce((s,i)=>s+i[1],0);
+// Same rule as the app: tax by price, whole cents, largest remainders first.
+const share=items.map(i=>Math.floor(TAX*i[1]/SUB));
+let left=TAX-share.reduce((a,b)=>a+b,0);
+items.map((i,n)=>[TAX*i[1]%SUB,n]).sort((a,b)=>b[0]-a[0]||a[1]-b[1]).slice(0,left).forEach(([,n])=>share[n]++);
+const money=c=>'$'+(c/100).toFixed(2);
+$('items').innerHTML=items.map(([n,c,on])=>`<button type="button" aria-pressed="${!!on}"><i></i><span>${n}</span><span>${(c/100).toFixed(2)}</span></button>`).join('');
+const buttons=[...$('items').children];
+const total=()=>{
+  let sum=0,tax=0,count=0;
+  buttons.forEach((b,n)=>{if(b.getAttribute('aria-pressed')==='true'){count++;tax+=share[n];sum+=items[n][1]+share[n]}});
+  $('sum').textContent=money(sum);
+  $('tax').textContent=count?`${count} ${count===1?'item, with its':'items, with their'} ${money(tax)} share of the tax`:'Nothing here for the rental';
+};
+buttons.forEach(b=>b.addEventListener('click',()=>{b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');total()}));
+total();
+}
+</script>
+</body>
+</html>
